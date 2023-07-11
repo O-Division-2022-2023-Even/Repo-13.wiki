@@ -1,8 +1,8 @@
 # Embodied energy of the materials used to build prototype
 
-| consumables |Specifications as per BOM|    |  |  |    | Quantity | Total|        | Unit embodied energy|     | Total embodied energy |
+| consumables|Specification as per BOM|    |  |  |    | Quantity | Total|        | Unit embodied energy|     | Total embodied energy |
 |-------------|-------------------------|----|--|--|----|----------|------|--------|---------------------|-----|-----------------------|
-|             |Length(m)|Width(m)|Thickness(m)|Volume(m^3)|Weight(kg)|          |Volume(m^3)| Weight(kg)|  MJ/m^3 |   MJ/kg    |         MJ            |
+|             |Length(m)|Width(m)|Thickness(m)|Volume(m^3)|Weight|          |Volume(m^3)| Weight(kg)|  MJ/m^3 |   MJ/kg    |   MJ  |
 |Acrylic sheet main body|0.15|0.09|0.004|0.000054|  |  4| 0.000216|0.257||117|30.069|
 |Acrylic sheet main body|0.09|0.09|0.004|0.0000324|  |  2| 0.0000648|0.077||117|9.009|
 |Acrylic sheet side arm|0.015|0.09|0.004|0.000054|  |  8| 0.0000432|0.051||117|5.967|
