@@ -7,7 +7,7 @@
 
  force = 4.69N
 
- Torque =force *radius
+ Torque =force * radius
        =4.69*0.24
        =1.13kgm
 Factor of safety=1.2
