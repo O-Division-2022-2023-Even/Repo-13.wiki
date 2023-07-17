@@ -1,5 +1,5 @@
   Motor sizing
- V0lume of the total bot=427.619 cubic.cm
+ Volume of the total bot=427.619 cubic.cm
 
  density of acrylic sheet =1.118 g/cm^3
 
