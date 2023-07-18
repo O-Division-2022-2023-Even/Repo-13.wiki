@@ -14,7 +14,7 @@
   
 
 ### Embodied Energy of Alternate material:
-| Calculations:                                    |
+| Calculations:                     |              |
 |-----------------------------------|--------------|
 |Total Volume                       | 0.004705 m^3v|
 |Density of PVC sheets              | 1330 Kg/M^3  |
