@@ -17,7 +17,7 @@
 | Calculations:                     |              |
 |-----------------------------------|--------------|
 |Total Volume                       | 0.004705 m^3 |
-|Density of PVC sheets              | 1330 Kg/M^3  |
+|Density of PVC sheets              | 1330 Kg/m^3  |
 |Total mass (Density*Volume)        |0.6258 Kg.    |
 |Unit Embodied energy of PVC sheets | 70 MJ/Kg     |
 |Total Embodied Energy              | 43.8 MJ.     |
