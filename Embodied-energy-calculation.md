@@ -14,4 +14,12 @@
   
 
 ### Embodied Energy of Alternate material:
-An alternate material to Acrylic sheets is Polyvinyl chloride sheets (PVC sheets) which has Embodied energy of 43MJ to the same mass. having Embodied energy lesser than acrylic sheets.
+| Calculations:                                    |
+|-----------------------------------|--------------|
+|Total Volume                       | 0.004705 m^3v|
+|Density of PVC sheets              | 1330 Kg/M^3  |
+|Total mass (Density*Volume)        |0.6258 Kg.    |
+|Unit Embodied energy of PVC sheets | 70 MJ/Kg     |
+|Total Embodied Energy              | 43.8 MJ.     |
+          
+An alternate material to Acrylic sheets is Polyvinyl chloride sheets (PVC sheets) which has Embodied energy of 43.8 MJ to the same mass. having Embodied energy lesser than acrylic sheets.
