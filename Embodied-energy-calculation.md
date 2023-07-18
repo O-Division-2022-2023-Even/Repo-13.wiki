@@ -12,3 +12,6 @@
 |Acrylic sheet head|0.05|0.04|0.004|0.000008|  |  6| 0.000048|0.057||117|6.669|
 |             |    |    |     |        |  |   |          |    ||Total|65.44|       
   
+
+# Embodied Energy of Alternate material:
+An alternate material to Acrylic sheets is Polyvinyl chloride sheets (PVC sheets) which has Embodied energy of 43MJ/kg to the same mass. having Embodied energy lesser than acrylic sheets.
