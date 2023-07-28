@@ -9,9 +9,9 @@ mass of motor = 2*250 gram = 500 gram
 mass= 978.07 g=0.978 kg
 c.o friction = 0.7 (wood and rubber)
 
- force = 0.978*0.7*9.8
+ force = 0.978 * 0.7 * 9.8
 force = 6.709 N
-multiplying factor of safety = 6.709 *1.2=8.0508
+multiplying factor of safety = 6.709 * 1.2=8.0508
 
  Torque =force * radius
        =8.0508*0.04
