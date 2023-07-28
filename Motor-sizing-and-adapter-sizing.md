@@ -16,7 +16,7 @@ multiplying factor of safety = 6.709 *1.2=8.0508
  Torque =force * radius
        =8.0508*0.04
        =0.322 Nm
-in kg-cm 0.322*100/9.8
+in kg-cm = 0.322*100/9.8
 
 Total torque=3.28 kgcm
  So we use the 2 Dc motor of 60rpm .
